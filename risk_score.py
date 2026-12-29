@@ -35,7 +35,7 @@ SOURCES = {
     "life_us": ["https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NVSS/USALEEP/CSV/US_A.CSV"],
     "life_me": ["https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NVSS/USALEEP/CSV/ME_A.CSV"],
     "life_wi": ["https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NVSS/USALEEP/CSV/WI_A.CSV"],
-    "places": ["https://data.cdc.gov/api/views/shc3-fzig/rows.csv?accessType=DOWNLOAD"],
+    "places": ["https://data.cdc.gov/resource/shc3-fzig.csv?$limit=100000"],
     "svi": ["https://svi.cdc.gov/Documents/Data/2018/csv/states/SVI_2018_US.csv",
             "https://svi.cdc.gov/Documents/Data/2018_SVI_Data/CSV/SVI2018_US.csv"],
 }
