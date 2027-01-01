@@ -1,0 +1,351 @@
+{
+  "tracts": 72411,
+  "people_m": 322.9,
+  "states": 51,
+  "tracts_with_life_expectancy": 67148,
+  "counties": 3108,
+  "life_expectancy_range": [
+    68.0,
+    78.5,
+    87.2
+  ],
+  "typical_measurement_error_years": 1.71,
+  "test_on_unseen_counties": {
+    "Same guess for everyone": {
+      "r2": -0.005,
+      "mae_years": 3.16,
+      "rank_correlation": null
+    },
+    "CDC vulnerability index alone": {
+      "r2": 0.28,
+      "mae_years": 2.62,
+      "rank_correlation": 0.542
+    },
+    "Linear model": {
+      "r2": 0.557,
+      "mae_years": 2.02,
+      "rank_correlation": 0.746
+    },
+    "Gradient boosting, social data only": {
+      "r2": 0.579,
+      "mae_years": 1.98,
+      "rank_correlation": 0.758
+    },
+    "Gradient boosting, social and care data": {
+      "r2": 0.608,
+      "mae_years": 1.91,
+      "rank_correlation": 0.778
+    }
+  },
+  "life_by_risk_tenth": [
+    83.03,
+    81.49,
+    80.58,
+    79.86,
+    79.08,
+    78.26,
+    77.34,
+    76.3,
+    74.95,
+    72.2
+  ],
+  "reach": [
+    {
+      "visited_%": 5,
+      "model_%": 22.8,
+      "svi_%": 12.8
+    },
+    {
+      "visited_%": 10,
+      "model_%": 41.7,
+      "svi_%": 25.3
+    },
+    {
+      "visited_%": 20,
+      "model_%": 68.1,
+      "svi_%": 46.4
+    },
+    {
+      "visited_%": 30,
+      "model_%": 83.2,
+      "svi_%": 63.8
+    },
+    {
+      "visited_%": 40,
+      "model_%": 92.0,
+      "svi_%": 77.2
+    },
+    {
+      "visited_%": 50,
+      "model_%": 96.3,
+      "svi_%": 86.7
+    }
+  ],
+  "drivers": [
+    {
+      "feature": "Smoking",
+      "importance": 0.2161,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Aged 65 or over",
+      "importance": 0.0801,
+      "direction": "longer"
+    },
+    {
+      "feature": "Limited English",
+      "importance": 0.0694,
+      "direction": "longer"
+    },
+    {
+      "feature": "Income per person",
+      "importance": 0.0428,
+      "direction": "longer"
+    },
+    {
+      "feature": "Group housing",
+      "importance": 0.0319,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Disability",
+      "importance": 0.0297,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Short sleep",
+      "importance": 0.0272,
+      "direction": "shorter"
+    },
+    {
+      "feature": "No vehicle",
+      "importance": 0.0241,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Aged 17 or under",
+      "importance": 0.0202,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Mobile homes",
+      "importance": 0.0179,
+      "direction": "shorter"
+    },
+    {
+      "feature": "No health insurance",
+      "importance": 0.0162,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Cholesterol screening",
+      "importance": 0.0144,
+      "direction": "longer"
+    },
+    {
+      "feature": "Binge drinking",
+      "importance": 0.0141,
+      "direction": "longer"
+    },
+    {
+      "feature": "Poverty",
+      "importance": 0.0139,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Large apartment blocks",
+      "importance": 0.0112,
+      "direction": "longer"
+    },
+    {
+      "feature": "Colon cancer screening",
+      "importance": 0.0109,
+      "direction": "longer"
+    },
+    {
+      "feature": "No high school diploma",
+      "importance": 0.0097,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Dental visit",
+      "importance": 0.0092,
+      "direction": "longer"
+    },
+    {
+      "feature": "Mammogram",
+      "importance": 0.0086,
+      "direction": "longer"
+    },
+    {
+      "feature": "Single-parent homes",
+      "importance": 0.008,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Yearly check-up",
+      "importance": 0.0079,
+      "direction": "shorter"
+    },
+    {
+      "feature": "No physical activity",
+      "importance": 0.0077,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Crowded homes",
+      "importance": 0.0072,
+      "direction": "shorter"
+    },
+    {
+      "feature": "Unemployment",
+      "importance": 0.0044,
+      "direction": "shorter"
+    }
+  ],
+  "clusters": {
+    "k": 5,
+    "silhouette": {
+      "3": 0.264,
+      "4": 0.212,
+      "5": 0.22,
+      "6": 0.188,
+      "7": 0.175,
+      "8": 0.18
+    },
+    "components": 7,
+    "variance_kept_%": 80.2,
+    "groups": [
+      {
+        "tracts": 7977,
+        "people_m": 27.1,
+        "risk": 89.6,
+        "life": 73.1,
+        "stands_out": [
+          "Short sleep high (+1.7)",
+          "Poverty high (+1.6)",
+          "Unemployment high (+1.5)",
+          "No physical activity high (+1.5)"
+        ]
+      },
+      {
+        "tracts": 25398,
+        "people_m": 110.8,
+        "risk": 64.0,
+        "life": 77.2,
+        "stands_out": [
+          "Mobile homes high (+0.6)",
+          "Disability high (+0.5)",
+          "Smoking high (+0.4)",
+          "Mammogram low (-0.4)"
+        ]
+      },
+      {
+        "tracts": 1578,
+        "people_m": 6.7,
+        "risk": 60.6,
+        "life": 77.4,
+        "stands_out": [
+          "Group housing high (+5.2)",
+          "Cholesterol screening low (-2.5)",
+          "Aged 17 or under low (-2.2)",
+          "Binge drinking high (+1.4)"
+        ]
+      },
+      {
+        "tracts": 8077,
+        "people_m": 39.9,
+        "risk": 56.9,
+        "life": 77.9,
+        "stands_out": [
+          "Limited English high (+2.1)",
+          "Crowded homes high (+2.0)",
+          "No high school diploma high (+1.8)",
+          "Colon cancer screening low (-1.6)"
+        ]
+      },
+      {
+        "tracts": 29381,
+        "people_m": 138.4,
+        "risk": 24.7,
+        "life": 80.9,
+        "stands_out": [
+          "Dental visit high (+0.9)",
+          "No physical activity low (-0.9)",
+          "Income per person high (+0.8)",
+          "Smoking low (-0.8)"
+        ]
+      }
+    ],
+    "unusual_share_%": 0.9
+  },
+  "states_highest": [
+    [
+      "WV",
+      76.0
+    ],
+    [
+      "MS",
+      73.4
+    ],
+    [
+      "KY",
+      72.7
+    ],
+    [
+      "LA",
+      69.8
+    ],
+    [
+      "AL",
+      69.8
+    ],
+    [
+      "AR",
+      68.7
+    ],
+    [
+      "TN",
+      68.2
+    ],
+    [
+      "OK",
+      66.0
+    ]
+  ],
+  "states_lowest": [
+    [
+      "UT",
+      35.4
+    ],
+    [
+      "NJ",
+      34.9
+    ],
+    [
+      "CT",
+      34.5
+    ],
+    [
+      "VT",
+      33.4
+    ],
+    [
+      "MN",
+      31.8
+    ],
+    [
+      "CA",
+      31.8
+    ],
+    [
+      "MA",
+      29.8
+    ],
+    [
+      "HI",
+      27.2
+    ]
+  ],
+  "minutes": 4.3
+}
